@@ -1,259 +1,540 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore the CodeHarbor Portfolio Website Starter.">
-    <title>Portfolio Website Starter | CodeHarbor</title>
+    <title>CodeHarbor | Build Smarter</title>
     <link rel="stylesheet" href="chat.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
-    <!-- Product page navigation -->
+    <!-- Navigation -->
     <header class="ch-header">
-        <a href="index.html#home" class="ch-logo">
+        <a href="#home" class="ch-logo">
             <span class="ch-logo-mark">&lt;/&gt;</span>
             Code<span>Harbor</span>
         </a>
 
         <nav class="ch-nav" aria-label="Main navigation">
-            <a href="chat.html#home">Home</a>
-            <a href="chat.html#projects">Products</a>
-            <a href="chat.html#about">About</a>
-            <a href="chat.html#contact">Support</a>
+            <a href="#home" class="ch-nav-active">Home</a>
+            <a href="#projects">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Support</a>
         </nav>
 
-        <a href="#product-details" class="ch-header-button">
-            Product details ↓
+        <a href="#projects" class="ch-header-button">
+            Explore Products <span>↗</span>
         </a>
     </header>
 
-    <!-- Product details -->
-    <main class="ch-detail-page" id="product-details">
+    <!-- Hero Section -->
+    <section class="ch-hero" id="home">
 
-        <a href="./chat.html#projects" class="ch-back-link">
-            ← Back to all products
-        </a>
+        <div class="ch-hero-content">
 
-        <div class="ch-detail-grid">
-
-            <div class="ch-detail-preview">
-                <span class="ch-section-label">CODEHARBOR COLLECTION / 01</span>
-
-                
-<div class="ch-preview">
-    <div class="ch-preview-toolbar">
-        <div class="ch-preview-dots">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-        <div class="ch-preview-address">portfolio-template.dev</div>
-    </div>
-
-    <div class="ch-preview-content">
-        <nav class="ch-preview-nav">
-            <span class="ch-preview-logo">Alex<span>.</span></span>
-            <div class="ch-preview-nav-links">
-                <span>About</span>
-                <span>Projects</span>
-                <span>Contact</span>
+            <div class="ch-announcement">
+                <span class="ch-status-dot"></span>
+                DIGITAL PRODUCTS FOR BUILDERS
             </div>
-        </nav>
 
-        <div class="ch-preview-hero">
-            <p class="ch-preview-label">HELLO, I'M A DEVELOPER</p>
-            <h2>Building digital<br>experiences that matter.</h2>
-            <p class="ch-preview-description">
-                I create clean, modern websites and useful digital experiences.
+            <h1>
+                Your Next Website
+                <span>Starts Here.</span>
+            </h1>
+
+            <p class="ch-hero-description">
+                Discover website templates, reusable UI components,
+                and code projects. Spend less time starting from
+                scratch and more time building.
             </p>
-            <span class="ch-preview-button">Explore my work ↗</span>
-        </div>
 
-        <div class="ch-preview-bottom">
-            <span>HTML &amp; CSS</span>
-            <span>Responsive Design</span>
-            <span>Modern UI</span>
-        </div>
-    </div>
-</div>
+            <div class="ch-hero-actions">
+                <a href="#projects" class="ch-button-primary">
+                    Explore Products <span>→</span>
+                </a>
 
-                <p class="ch-detail-caption">
-                    Illustrative preview — replace with a screenshot
-                    of the finished product before selling it.
-                </p>
+                <a href="#about" class="ch-button-secondary">
+                    Discover CodeHarbor
+                </a>
             </div>
 
-            <div class="ch-detail-information">
-
-                <span class="ch-product-category">PORTFOLIO TEMPLATE</span>
-
-                <h1>Portfolio Website Starter</h1>
-
-                <p class="ch-detail-description">
-                    A starting point for building a personal website
-                    to showcase your skills, projects, and experience.
-                    Customize the content to create your own portfolio.
-                </p>
-
-                <div class="ch-detail-price">
-                    <span>Planned price</span>
-                    <strong>GH₵49</strong>
+            <div class="ch-hero-benefits">
+                <div class="ch-benefit">
+                    <span class="ch-benefit-icon">✓</span>
+                    Responsive designs
                 </div>
 
-                <p class="ch-detail-status">
-                     Available for purchase.
-                </p>
+                <div class="ch-benefit">
+                    <span class="ch-benefit-icon">⌘</span>
+                    Developer-friendly code
+                </div>
 
-                <a href="https://paystack.shop/pay/portfolio-website-starter" 
-   target="_blank" 
-   rel="noopener noreferrer" 
-   class="ch-detail-button">
-    Buy & Download — GH₵49 <span>↗</span>
-</a>
+                <div class="ch-benefit">
+                    <span class="ch-benefit-icon">↗</span>
+                    Built to customize
+                </div>
+            </div>
 
-                <div class="ch-detail-divider"></div>
+        </div>
 
-                <h2>What it is designed to include</h2>
+        <!-- Code Preview -->
+        <div class="ch-hero-visual">
+            <div class="ch-code-window">
 
-                <ul class="ch-detail-features">
-                    <li>Responsive portfolio layout</li>
-                    <li>About, projects, skills, and contact sections</li>
-                    <li>HTML and CSS source files</li>
-                    <li>Instructions for customization</li>
-                </ul>
+                <div class="ch-window-bar">
+                    <div class="ch-window-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
 
-                <h2>Requirements</h2>
+                    <span class="ch-window-title">
+                        your-next-project.html
+                    </span>
 
-                <p class="ch-detail-description">
-                    A code editor such as Visual Studio Code and a
-                    modern web browser. No paid software is required
-                    for basic HTML and CSS editing.
-                </p>
+                    <span class="ch-window-status">HTML</span>
+                </div>
 
-                <p class="ch-detail-license">
-                    Before selling, add a clear license describing
-                    what buyers may do with the code.
-                </p>
+                <div class="ch-code-body">
+                    <div><span class="ch-line-number">01</span>
+                        <span class="ch-code-muted">&lt;section&gt;</span>
+                    </div>
+                    <div><span class="ch-line-number">02</span>
+                        &nbsp;&nbsp;<span class="ch-code-green">class</span>=<span class="ch-code-yellow">"your-project"</span>
+                    </div>
+                    <div><span class="ch-line-number">03</span>
+                        &nbsp;&nbsp;<span class="ch-code-muted">&lt;h1&gt;</span>
+                    </div>
+                    <div><span class="ch-line-number">04</span>
+                        &nbsp;&nbsp;&nbsp;&nbsp;<span class="ch-code-white">Build something great.</span>
+                    </div>
+                    <div><span class="ch-line-number">05</span>
+                        &nbsp;&nbsp;<span class="ch-code-muted">&lt;/h1&gt;</span>
+                    </div>
+                    <div><span class="ch-line-number">06</span>
+                        <span class="ch-code-muted">&lt;/section&gt;</span>
+                    </div>
+                </div>
+
+                <div class="ch-code-footer">
+                    <span>
+                        <span class="ch-status-dot"></span>
+                        Clean code. New possibilities.
+                    </span>
+                    <span>CodeHarbor</span>
+                </div>
 
             </div>
 
-            
-<section class="ch-included">
-    <span class="ch-section-label">YOUR DOWNLOAD</span>
-    <h2>What's Included</h2>
-    <p class="ch-included-intro">
-        Everything you need to start customizing your personal portfolio website.
-    </p>
+            <div class="ch-floating-card">
+                <div class="ch-floating-icon">&lt;/&gt;</div>
+                <div>
+                    <strong>Build smarter</strong>
+                    <span>Start with a solid foundation.</span>
+                </div>
+                <span class="ch-floating-check">✓</span>
+            </div>
 
-    <div class="ch-included-grid">
-        <div class="ch-included-card">
-            <div class="ch-included-icon">01</div>
-            <h3>HTML Source File</h3>
-            <p>The structure and content of your portfolio website.</p>
+            <div class="ch-visual-glow"></div>
         </div>
 
-        <div class="ch-included-card">
-            <div class="ch-included-icon">02</div>
-            <h3>CSS Stylesheet</h3>
-            <p>Styling for colors, layouts, typography and responsive design.</p>
+        <div class="ch-hero-bottom">
+            <span>YOUR IDEAS, YOUR NEXT BUILD</span>
+            <span class="ch-hero-bottom-line"></span>
+            <a href="#projects">Browse the collection ↓</a>
         </div>
 
-        <div class="ch-included-card">
-            <div class="ch-included-icon">03</div>
-            <h3>Customization Guide</h3>
-            <p>Instructions to help you edit text, colors and sections.</p>
+    </section>
+    
+
+   
+    
+    <!-- CodeHarbor Product Catalogue -->
+    <section class="ch-products" id="projects">
+
+        <div class="ch-section-heading">
+            <div>
+                <span class="ch-section-label">THE CODEHARBOR COLLECTION</span>
+                <h2>Build your next <span>big idea.</span></h2>
+                <p>
+                    Explore ready-to-customize digital resources
+                    designed to help you build faster.
+                </p>
+            </div>
+
+            <span class="ch-product-count">04 COLLECTIONS</span>
         </div>
 
-        <div class="ch-included-card">
-            <div class="ch-included-icon">04</div>
-            <h3>Responsive Layout</h3>
-            <p>A design intended to adapt to desktop and mobile screens.</p>
+        <div class="ch-product-grid">
+
+            <!-- Product 1 -->
+            <article class="ch-product-card">
+                <div class="ch-product-preview ch-preview-portfolio">
+                    <span class="ch-preview-label">HTML · CSS</span>
+                    <div class="ch-mini-browser">
+                        <div class="ch-mini-top"></div>
+                        <div class="ch-mini-content">
+                            <span class="ch-mini-line"></span>
+                            <span class="ch-mini-line short"></span>
+                            <span class="ch-mini-button"></span>
+                        </div>
+                    </div>
+                    <span class="ch-product-number">01</span>
+                </div>
+
+                <div class="ch-product-info">
+                    <span class="ch-product-category">PERSONAL BRANDING</span>
+                    <h3>Portfolio Website Starter</h3>
+                    <p>
+                        A clean, responsive portfolio template
+                        for developers and freelancers.
+                    </p>
+
+                    <div class="ch-product-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Responsive</span>
+                    </div>
+
+                    <div class="ch-product-bottom">
+                        <div>
+                            <span class="ch-price-label">Sample price</span>
+                            <strong>GH₵49</strong>
+                        </div>
+                        <a href="portfolio-starter.html" class="ch-product-link">
+                            View details ↗
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Product 2 -->
+            <article class="ch-product-card">
+                <div class="ch-product-preview ch-preview-business">
+                    <span class="ch-preview-label">HTML · CSS · JS</span>
+                    <div class="ch-mini-browser">
+                        <div class="ch-mini-top"></div>
+                        <div class="ch-mini-content">
+                            <span class="ch-mini-line"></span>
+                            <span class="ch-mini-line short"></span>
+                            <span class="ch-mini-button"></span>
+                        </div>
+                    </div>
+                    <span class="ch-product-number">02</span>
+                </div>
+
+                <div class="ch-product-info">
+                    <span class="ch-product-category">BUSINESS WEBSITES</span>
+                    <h3>Business Landing Page</h3>
+                    <p>
+                        A professional starting point for small
+                        businesses, services, and startups.
+                    </p>
+
+                    <div class="ch-product-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="ch-product-bottom">
+                        <div>
+                            <span class="ch-price-label">Sample price</span>
+                            <strong>GH₵79</strong>
+                        </div>
+                        <a href="#contact" class="ch-product-link">
+                            View details ↗
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Product 3 -->
+            <article class="ch-product-card">
+                <div class="ch-product-preview ch-preview-ui">
+                    <span class="ch-preview-label">UI COMPONENTS</span>
+                    <div class="ch-ui-shapes">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span class="ch-product-number">03</span>
+                </div>
+
+                <div class="ch-product-info">
+                    <span class="ch-product-category">DESIGN RESOURCES</span>
+                    <h3>Reusable UI Components</h3>
+                    <p>
+                        A collection of interface elements to
+                        help speed up your frontend workflow.
+                    </p>
+
+                    <div class="ch-product-tags">
+                        <span>CSS</span>
+                        <span>UI</span>
+                        <span>Frontend</span>
+                    </div>
+
+                    <div class="ch-product-bottom">
+                        <div>
+                            <span class="ch-price-label">Sample price</span>
+                            <strong>GH₵25</strong>
+                        </div>
+                        <a href="#contact" class="ch-product-link">
+                            View details ↗
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Product 4 -->
+            <article class="ch-product-card">
+                <div class="ch-product-preview ch-preview-dashboard">
+                    <span class="ch-preview-label">DASHBOARD UI</span>
+                    <div class="ch-dashboard-shapes">
+                        <span></span>
+                        <div>
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+                    </div>
+                    <span class="ch-product-number">04</span>
+                </div>
+
+                <div class="ch-product-info">
+                    <span class="ch-product-category">WEB APPLICATIONS</span>
+                    <h3>Developer Dashboard UI</h3>
+                    <p>
+                        A dashboard interface concept for
+                        projects, analytics, and admin tools.
+                    </p>
+
+                    <div class="ch-product-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>UI Design</span>
+                    </div>
+
+                    <div class="ch-product-bottom">
+                        <div>
+                            <span class="ch-price-label">Sample price</span>
+                            <strong>GH₵65</strong>
+                        </div>
+                        <a href="#contact" class="ch-product-link">
+                            View details ↗
+                        </a>
+                    </div>
+                </div>
+            </article>
+
         </div>
-    </div>
+
+        <div class="ch-products-footer">
+            <span>MORE DIGITAL RESOURCES COMING SOON</span>
+            <span class="ch-products-footer-line"></span>
+        </div>
+
+    </section>
+
 
     
-</section>
+    <!-- About CodeHarbor -->
+    <section class="ch-about" id="about">
 
+        <div class="ch-about-content">
+            <span class="ch-section-label">WHY CODEHARBOR?</span>
 
+            <h2>
+                Less time starting.
+                <span>More time creating.</span>
+            </h2>
 
+            <p>
+                CodeHarbor is being built to help developers,
+                freelancers, students, and businesses access
+                practical digital resources without starting
+                every project from zero.
+            </p>
 
-<div class="faq-item">
-  <h3>How do I receive the template after payment?</h3>
-  <p>
-    Immediately after completing checkout on Paystack, you are redirected straight to the downloadable <strong>portfolio-website-starter.zip</strong> package containing the HTML, CSS, JavaScript, and setup guide.
-  </p>
-</div>
+            <p>
+                Our goal is to provide clean code, customizable
+                templates, and useful starting points that make
+                building websites easier.
+            </p>
 
-<div class="faq-item">
-  <h3>Can I customize the colors, fonts, and layout?</h3>
-  <p>
-    Yes. Everything is built with clean, dependency-free HTML, CSS, and vanilla JavaScript. You can open the files in any code editor (like VS Code) and swap in your own text, projects, and accent colors in minutes.
-  </p>
-</div>
-
-<div class="faq-item">
-  <h3>Do I need a backend or framework to host this?</h3>
-  <p>
-    No. It is a static website template that runs directly in any browser and can be hosted for free on GitHub Pages, Netlify, Vercel, or any standard web host.
-  </p>
-</div>
-
-
-
-<section class="ch-related">
-    <span class="ch-section-label">KEEP EXPLORING</span>
-    <h2>Related Products</h2>
-    <p class="ch-related-intro">
-        Explore more digital products planned for CodeHarbor.
-    </p>
-
-    <div class="ch-related-grid">
-        <article class="ch-related-card">
-            <span class="ch-related-number">01</span>
-            <h3>Business Landing Page</h3>
-            <p>A modern landing-page concept for businesses.</p>
-            <span class="ch-related-price">GH₵79</span>
-            <a href="./index.html#projects">Explore products ↗</a>
-        </article>
-
-        <article class="ch-related-card">
-            <span class="ch-related-number">02</span>
-            <h3>Reusable UI Components</h3>
-            <p>A planned collection of reusable interface elements.</p>
-            <span class="ch-related-price">GH₵25</span>
-            <a href="./index.html#projects">Explore products ↗</a>
-        </article>
-
-        <article class="ch-related-card">
-            <span class="ch-related-number">03</span>
-            <h3>Developer Dashboard UI</h3>
-            <p>A dashboard design concept for developers.</p>
-            <span class="ch-related-price">GH₵65</span>
-            <a href="./index.html#projects">Explore products ↗</a>
-        </article>
-    </div>
-
-    <p class="ch-related-note">
-        These are planned listings and are not currently available to purchase.
-    </p>
-</section>
-
-
-
-
-        </div>
-
-    </main>
-
-    <footer class="ch-footer">
-        <div class="ch-footer-bottom">
-            <p>&copy; 2026 CodeHarbor. All rights reserved.</p>
-            <a href="./chat.html" class="ch-back-link">
-                Back to homepage ↑
+            <a href="#projects" class="ch-button-primary">
+                Explore the collection <span>→</span>
             </a>
         </div>
+
+        <div class="ch-about-features">
+
+            <article class="ch-feature">
+                <span class="ch-feature-icon">&lt;/&gt;</span>
+                <div>
+                    <h3>Developer-friendly</h3>
+                    <p>Code that's organized and easier to understand.</p>
+                </div>
+                <span class="ch-feature-number">01</span>
+            </article>
+
+            <article class="ch-feature">
+                <span class="ch-feature-icon">◇</span>
+                <div>
+                    <h3>Made to customize</h3>
+                    <p>Adapt designs to fit your own ideas and projects.</p>
+                </div>
+                <span class="ch-feature-number">02</span>
+            </article>
+
+            <article class="ch-feature">
+                <span class="ch-feature-icon">↗</span>
+                <div>
+                    <h3>Built for progress</h3>
+                    <p>Start with a foundation and focus on what matters.</p>
+                </div>
+                <span class="ch-feature-number">03</span>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    
+    <!-- CodeHarbor Support and Contact -->
+    <section class="ch-contact" id="contact">
+
+        <div class="ch-contact-heading">
+            <span class="ch-section-label">WE'RE HERE TO HELP</span>
+
+            <h2>
+                Let's talk about
+                <span>your next build.</span>
+            </h2>
+
+            <p>
+                Have a question about a product, need help with code,
+                or want to work with CodeHarbor? Send us a message.
+            </p>
+        </div>
+
+        <div class="ch-contact-layout">
+
+            <!-- Contact information -->
+            <div class="ch-contact-info">
+
+                <div class="ch-contact-intro">
+                    <span class="ch-contact-icon">&lt;/&gt;</span>
+                    <h3>Get in touch</h3>
+                    <p>
+                        Tell us what you need. We're building
+                        CodeHarbor to make your development journey easier.
+                    </p>
+                </div>
+
+                <div class="ch-contact-option">
+                    <span class="ch-contact-option-icon">@</span>
+                    <div>
+                        <h4>Email support</h4>
+                        <p>For product questions and general enquiries.</p>
+                        <span class="ch-contact-note">
+                            rboadu307@gmail.com
+                        </span>
+                    </div>
+                </div>
+
+                <div class="ch-contact-option">
+                    <span class="ch-contact-option-icon">⌘</span>
+                    <div>
+                        <h4>Product assistance</h4>
+                        <p>
+                            Get help understanding product features
+                            and requirements.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="ch-contact-note-box">
+                    <span class="ch-status-dot"></span>
+                    <p>
+                        <strong>Building something together</strong>
+                        <span>
+                            Your feedback can help shape the
+                            CodeHarbor collection.
+                        </span>
+                    </p>
+                </div>
+
+            </div>
+
+           
+<!-- Contact Form -->
+<form id="contact-form"
+      action="https://formspree.io/f/xeaawdgp"
+      method="POST">
+
+  <div class="form-group">
+    <label for="name">Your name</label>
+    <input
+      type="text"
+      id="name"
+      name="name"
+      placeholder="Enter your full name"
+      autocomplete="name"
+      required
+    />
+  </div>
+
+  <div class="form-group">
+    <label for="email">Email address</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      placeholder="Enter your email address"
+      autocomplete="email"
+      required
+    />
+  </div>
+
+  <div class="form-group">
+    <label for="topic">What can we help you with?</label>
+    <select id="topic" name="topic" required>
+      <option value="" disabled selected>Select a topic</option>
+      <option value="Technical support">Technical support</option>
+      <option value="Product enquiry">Product enquiry</option>
+      <option value="Business collaboration">Business collaboration</option>
+      <option value="Something else">Something else</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="message">Your message</label>
+    <textarea
+      id="message"
+      name="message"
+      rows="5"
+      placeholder="Write your message here..."
+      required
+    ></textarea>
+  </div>
+
+  <button type="submit">Send message &rarr;</button>
+</form>
+
+        </div>
+
+    </section>
+
+
+
+
+    <footer>
+        <p>&copy; 2026 CodeHarbor. All rights reserved.</p>
     </footer>
 
 </body>
